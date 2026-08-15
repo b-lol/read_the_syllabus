@@ -1,0 +1,15 @@
+# Virtual environment
+venv/
+
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Generated output — lecture images, caches, notes, vector database
+output/
+
+# Source lecture PDFs (course material, not mine to publish)
+*.pdf
+
+# Environment variables
+.env
